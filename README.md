@@ -214,11 +214,11 @@ Thanks to all the amazing people who have contributed to this project!
 
 ## Star History
 
-<a href="https://www.star-history.com/#biplobsd/running_services_monitor&type=timeline&legend=top-left">
+<a href="https://star-history.dera.page/#biplobsd/running_services_monitor&type=timeline&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=biplobsd/running_services_monitor&type=timeline&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=biplobsd/running_services_monitor&type=timeline&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=biplobsd/running_services_monitor&type=timeline&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://star-history.dera.page/svg?repos=biplobsd/running_services_monitor&type=timeline&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://star-history.dera.page/svg?repos=biplobsd/running_services_monitor&type=timeline&legend=top-left" />
+   <img alt="Star History Chart" src="https://star-history.dera.page/svg?repos=biplobsd/running_services_monitor&type=timeline&legend=top-left" />
  </picture>
 </a>
 
